@@ -1,0 +1,5 @@
+/.lake/
+/.tooling/
+/build/
+/lake-manifest.json
+/.tmp-*.json
